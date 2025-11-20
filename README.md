@@ -1,0 +1,2 @@
+Global Health Statistics Analysis — Conducted a comparative analysis of health statistics to assess the relationship between vaccination coverage and disease rates. Developed an AI-powered, question-answering system using DistilBERT to extract real-time insights from the health dataset and proposed data-driven policy recommendations. 
+●	Technologies Used: Python, Data Analysis, Statistical Analysis, DistilBERT, Hugging Face Transformers. 
